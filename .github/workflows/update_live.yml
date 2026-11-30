@@ -2,7 +2,9 @@ name: Update Facebook Live ID
 
 on:
   schedule:
-    - cron: '0 * * * *'
+   - cron: '5 13 * * *'
+   - cron: '35 18 * * *'
+   - cron: '5 20 * * *'
   workflow_dispatch:
 
 jobs:
