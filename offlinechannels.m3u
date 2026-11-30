@@ -377,3 +377,13 @@ https://ertflix.ascdn.broadpeak.io/ertlive/music/default/index.m3u8
 https://raw.githubusercontent.com/jimgate07/grtv/master/streams/XTV.m3u8
 #EXTINF:-1 group-title="ΜΟΥΣΙΚΗ" tvg-logo="https://i.imgur.com/ghXyWCa.png",XTVISION 2
 https://raw.githubusercontent.com/jimgate07/grtv/master/streams/XTV2.m3u8
+#EXTINF:-1 group-title="📡HYBRID" tvg-name="sportfmtv1" tvg-logo="https://i.imgur.com/CS7k4Es.png",ΣΠΟΡ FM TV 1
+webview:https://www.sportfmtv.gr/el/media-video/sport-fm-linear-channel-1
+#EXTINF:-1 group-title="📡HYBRID" tvg-name="sportfmtv2" tvg-logo="https://i.imgur.com/X4Y4E99.png",ΣΠΟΡ FM TV 2
+webview:https://www.sportfmtv.gr/el/media-video/sport-fm-linear-channel-2
+#EXTINF:-1 group-title="📡HYBRID" tvg-name="sportfmtv3" tvg-logo="https://i.imgur.com/8fOwZkX.png",ΣΠΟΡ FM TV 3 (ΔΕΝ ΕΚΠΕΜΠΕΙ 24/7)
+webview:https://www.sportfmtv.gr/el/media-video/sport-fm-linear-channel-3
+#EXTINF:-1 group-title="📡HYBRID" tvg-name="sportfmtv4" tvg-logo="https://i.imgur.com/koImXdB.png",ΣΠΟΡ FM TV 4 (ΔΕΝ ΕΚΠΕΜΠΕΙ 24/7)
+webview:https://www.sportfmtv.gr/el/media-video/sport-fm-linear-channel-4
+#EXTINF:-1 group-title="📡HYBRID" tvg-name="sportfmtv5" tvg-logo="https://i.imgur.com/9e5VGmr.png",ΣΠΟΡ FM TV 5 (ΔΕΝ ΕΚΠΕΜΠΕΙ 24/7)
+webview:https://www.sportfmtv.gr/el/media-video/sport-fm-linear-channel-5
