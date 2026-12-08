@@ -162,17 +162,17 @@ http://telmaco-cdn.akamaized.net/starcgr/default/index.m3u8 | http://195.226.218
 #EXTINF:-1 group-title="🌿ΣΤΕΡΕΑ ΕΛΛΑΔΑ" tvg-name="etv" tvg-logo="https://i.imgur.com/QUcHOcN.png",E TV
 https://neon.streams.gr:8081/epsilontv/index.m3u8 | https://cdn5.smart-tv-data.com/local/epsilontv/manifest.mpd
 #EXTINF:-1 group-title="🐚ΚΡΗΤΗ" tvg-name="krhthtv" tvg-logo="https://i.imgur.com/7u8BIPU.png",ΚΡΗΤΗ TV
-https://cdn5.smart-tv-data.com/regio/CreteTV/playlist.m3u8 | https://cretetvlive.siliconweb.com/cretetv/liveabr/playlist.m3u8 | https://opentv-livehybrid.siliconweb.com/openTvLive/kritiTV/playlist.m3u8 | http://195.226.218.165/regio/CreteTV/mpeg.2ts | http://cdn5.smart-tv-data.com/regio/CreteTV/manifest.mpd
+https://cdn5.smart-tv-data.com/regio/CreteTV/playlist.m3u8 | https://cretetvlive.siliconweb.com/cretetv/liveabr/playlist.m3u8 | https://opentv-livehybrid.siliconweb.com/openTvLive/kritiTV/playlist.m3u8 | http://195.226.218.165/regio/CreteTV/mpeg.2ts | https://cdn5.smart-tv-data.com/regio/CreteTV/manifest.mpd
 #EXTINF:-1 group-title="🐚ΚΡΗΤΗ" tvg-name="krititv1" tvg-logo="https://i.imgur.com/F6Delpa.png",ΚΡΗΤΗ 1
 https://livetv.streams.ovh:8081/kriti/index.m3u8 | https://cdn5.smart-tv-data.com/live/KRHTH1/manifest.mpd
 #EXTINF:-1 group-title="🐚ΚΡΗΤΗ" tvg-name="neatvcrete" tvg-logo="https://i.imgur.com/abWdzq2.png",ΝΕΑ TV
 https://live.neatv.gr:8888/hls/neatv.m3u8
 #EXTINF:-1 group-title="🐚ΚΡΗΤΗ" tvg-name="creta" tvg-logo="https://i.imgur.com/6XBDcU0.png",CRETA
-http://live.streams.ovh:1935/tvcreta/tvcreta/playlist.m3u8 | https://cdn5.smart-tv-data.com/local/tvcreta/manifest.mpd
+https://live.streams.ovh/tvcreta/tvcreta/playlist.m3u8 | https://cdn5.smart-tv-data.com/local/tvcreta/manifest.mpd
 #EXTINF:-1 group-title="🏝️ΔΩΔ/ΣΟΥ ΣΑΜΟΣ" tvg-name="aigaiotv" tvg-logo="https://i.imgur.com/DDCv1El.png",ΑΙΓΑΙΟ TV
 https://fr.crystalweb.net:1936/aigaiotv/aigaiotv/playlist.m3u8 | hhttps://183.giatvcdn.com/ssh101/ssh101/aigaiotv/playlist.m3u8
 #EXTINF:-1 group-title="🏝️ΔΩΔ/ΣΟΥ ΣΑΜΟΣ" tvg-name="samiakitv" tvg-logo="https://i.imgur.com/ajnEOPS.png",ΣΑΜΙΑΚΗ TV
-http://live.cast-control.eu:1935/samiaki/samiaki/playlist.m3u8
+https://live.cast-control.eu/samiaki/samiaki/playlist.m3u8
 #EXTINF:-1 group-title="🏝️ΔΩΔ/ΣΟΥ ΣΑΜΟΣ" tvg-name="kostv" tvg-logo="https://i.imgur.com/N9cHGyW.png",KOS TV
 https://eu1.streams.gr:8081/kostv/index.m3u8
 #EXTINF:-1 group-title="🏝️ΔΩΔ/ΣΟΥ ΣΑΜΟΣ" tvg-name="kosmos" tvg-logo="https://i.imgur.com/NrXQOE7.png",KOSMOS TV
@@ -184,7 +184,7 @@ https://eco.streams.ovh:1936/syrostv1/syrostv1/playlist.m3u8 | https://cdn5.smar
 #EXTINF:-1 group-title="🚢ΚΥΚΛΑΔΕΣ" tvg-name="volcano" tvg-logo="https://i.imgur.com/DsrUKRY.png",VOLCANO TV (ΜΟΝΟ ΤΟ ΔΕΛΤΙΟ ΕΙΔΗΣΕΩΝ 13:00-14:00)
 webview:https://eurovibesgreece.blogspot.com/2026/10/volcano-tv_02081094755.html
 #EXTINF:-1 group-title="⚓️Β.Α. ΑΙΓΑΙΟΥ" tvg-name="aeolos" tvg-logo="https://i.imgur.com/cxciffB.png",AEOLOS TV
-http://cdn.istoikona.com/aeolostv/live/playlist.m3u8 | https://cdn5.smart-tv-data.com/local/aeolostv/manifest.mpd
+https://cdn.istoikona.com/aeolostv/live/playlist.m3u8 | https://cdn5.smart-tv-data.com/local/aeolostv/manifest.mpd
 #EXTINF:-1 group-title="⚓️Β.Α. ΑΙΓΑΙΟΥ" tvg-name="alithiatv" tvg-logo="https://i.imgur.com/oI0KCOA.png",ΑΛΗΘΕΙΑ TV (LIVE ΜΟΝΟ 17:00-00:00)
 https://raw.githubusercontent.com/jimgate07/grtv/master/streams/alithiatv.m3u8 | https://www.alithia.gr/tv/live|weballdig
 #EXTINF:-1 group-title="🌍ΔΙΕΘΝΗ ΔΙΚΤΥΑ" tvg-name="ertworld" tvg-logo="https://i.imgur.com/9QZjC3x.png",ΕΡΤ COSMOS
