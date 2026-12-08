@@ -22,7 +22,7 @@ https://livestar.siliconweb.com/media/star4/star4.m3u8 | https://livestar.silico
 #EXTINF:-1 group-title="🇬🇷ΠΑΝΕΛΛΑΔΙΚΑ" tvg-name="mtv" tvg-logo="https://i.imgur.com/RVs0GZa.png",MAK. HD
 https://mcdn.antennaplus.gr/live/media0/MAK/HLS/MAK.m3u8 | https://fastly.live.brightcove.com/6393647594112/eu-central-1/6415884360001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiaDUyMXZnLmVncmVzcy53YzQ3bTEiLCJhY2NvdW50X2lkIjoiNjQxNTg4NDM2MDAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE1ODg0MzYwMDAxIl0sImp0aSI6IjYzOTM2NDc1OTQxMTIifQ.QGfp2w09MoH6GQOlNde4bqqkgVjaiSQtqJ2-DYdFJDA/playlist-hls-dvr.m3u8|license_type=clearkey&license_key=686762b8b993394586b7b16db45ed076:c7a429f66e64426ca1b404235470f4db, 16b6925591d93562869ef14b74697fd9:d87a102ce62f51cc103ebb5cedd4508b, bc6550b73ed433b0b7640d1f4e574537:cb39a5ee4def0a5def672d8766ba9896, adfb65b161aa39f89782e3c404f700c3:af88f9ba82b05559e956ee4df5b68388 | https://mcdn.antennaplus.gr/live/media0/MAK/Dash/MAK.mpd 
 #EXTINF:-1 group-title="🇬🇷ΠΑΝΕΛΛΑΔΙΚΑ" tvg-name="vouli" tvg-logo="https://i.imgur.com/RJ5KBOl.png",ΒΟΥΛΗ 
-https://ert-live.ascdn.broadpeak.io/bpk-tv/VOULITV/default/index.m3u8 | https://ert-ucdn.broadpeak-aas.com/bpk-tv/VOULITV/default/index.m3u8 | https://702e2e484b144c71ba38bca0d41f37cd.msvdn.net/bpk-tv/Vouli_World/default/index.m3u8 | http://diavlos-cache.cnt.grnet.gr/parltv/webtv-1b.sdp/playlist.m3u8 | https://ert-ucdn.broadpeak-aas.com/bpk-tv/Vouli_World/default/index.mpd | https://ert-ucdn.broadpeak-aas.com/bpk-tv/VOULITV/default/index.mpd
+https://ert-live.ascdn.broadpeak.io/bpk-tv/VOULITV/default/index.m3u8 | https://ert-ucdn.broadpeak-aas.com/bpk-tv/VOULITV/default/index.m3u8 | https://702e2e484b144c71ba38bca0d41f37cd.msvdn.net/bpk-tv/Vouli_World/default/index.m3u8 | https://diavlos-cache.cnt.grnet.gr/parltv/webtv-1b.sdp/playlist.m3u8 | https://ert-ucdn.broadpeak-aas.com/bpk-tv/Vouli_World/default/index.mpd | https://ert-ucdn.broadpeak-aas.com/bpk-tv/VOULITV/default/index.mpd
 #EXTINF:-1 group-title="🇨🇾ΚΥΠΡΙΑKA" tvg-name="rik1" tvg-logo="https://i.imgur.com/hCTiZPB.png",ΡΙΚ 1 (ΜΟΝΟ ΣΤΗΝ ΚΥΠΡΟ)
 https://l6.cloudskep.com/rikct/rik1/playlist.m3u8
 #EXTINF:-1 group-title="🇨🇾ΚΥΠΡΙΑKA" tvg-name="rik2" tvg-logo="https://i.imgur.com/wqJi4TF.png",ΡΙΚ 2 (ΜΟΝΟ ΣΤΗΝ ΚΥΠΡΟ)
@@ -32,7 +32,7 @@ https://l6.cloudskep.com/rikct/rikhd/playlist.m3u8
 #EXTINF:-1 group-title="🇨🇾ΚΥΠΡΙΑKA" tvg-name="riksat" tvg-logo="https://i.imgur.com/kPluFii.png",ΡΙΚ SAT 
 https://l3.cloudskep.com/cybcsat/abr/playlist.m3u8 | https://ert-live.ascdn.broadpeak.io/bpk-tv/RIK/default/index.m3u8 | https://ert-ucdn.broadpeak-aas.com/bpk-tv/RIK/default/index.m3u8 | https://702e2e484b144c71ba38bca0d41f37cd.msvdn.net/bpk-tv/RIK/default/index.m3u8 | https://ert-ucdn.broadpeak-aas.com/bpk-tv/RIK/default/index.mpd
 #EXTINF:-1 group-title="🇨🇾ΚΥΠΡΙΑKA" tvg-name="sigma" tvg-logo="https://i.imgur.com/VPkG0DA.png",SIGMA ΚΥΠΡΟΥ  
-https://ottstream4.primetel.com.cy/streaming-web/SigmaLive/playlist.m3u8 | https://sl3.sigmatv.com/hls/live.m3u8 | http://sl2.sigmatv.com/hls/live.m3u8 | https://sl1.sigmatv.com/hls/live.m3u8
+https://ottstream4.primetel.com.cy/streaming-web/SigmaLive/playlist.m3u8 | https://sl3.sigmatv.com/hls/live.m3u8 | https://sl2.sigmatv.com/hls/live.m3u8 | https://sl1.sigmatv.com/hls/live.m3u8
 #EXTINF:-1 group-title="🇨🇾ΚΥΠΡΙΑKA" tvg-name="ant1cy" tvg-logo="https://i.imgur.com/oy02hGv.png",ANT1 ΚΥΠΡΟΥ
 https://l2.cloudskep.com/ant1cm2/abr/playlist.m3u8
 #EXTINF:-1 group-title="🇨🇾ΚΥΠΡΙΑKA" tvg-name="omega" tvg-logo="https://i.imgur.com/Np7xLfk.png",OMEGA ΚΥΠΡΟΥ  
@@ -56,7 +56,7 @@ https://hbbtv.ert.gr/stream.php/v/vid_ertplay5_mpeg.2ts | https://ert-live.ascdn
 #EXTINF:-1 group-title="📡HYBRID" tvg-name="ertkids" tvg-logo="https://i.imgur.com/RvrQSAs.png",ΕΡΤ KIDS TV
 http://195.226.218.163/vid/kidstv-hbbtv/mpeg.2ts | https://ert-live.ascdn.broadpeak.io/bpk-tv/ERTKids/default/index.m3u8 | https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTKids/default/index.m3u8 
 #EXTINF:-1 group-title="📡HYBRID" tvg-name="meganews" tvg-logo="https://i.imgur.com/owoR8Xi.png",MEGA NEWS
-https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8 | http://vid1.megatv-ctv.com/mega/meganews/mpeg.2ts | http://195.226.218.167/mega/meganews/mpeg.2ts
+https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8 | https://vid1.megatv-ctv.com/mega/meganews/mpeg.2ts | http://195.226.218.167/mega/meganews/mpeg.2ts
 #EXTINF:-1 group-title="📡HYBRID" tvg-logo="https://i.imgur.com/M2ztT2a.png",EΡΤ NEWS NOHMATIKH
 http://hbbtv.ert.gr/stream.php/v/vid_ertplay4_mpeg.2ts | https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews_Sign/default/index.m3u8 | https://ert-live.ascdn.broadpeak.io/bpk-tv/ERTNews_Sign/default/index.m3u8
 #EXTINF:-1 group-title="📡HYBRID" tvg-name="ertnews2" tvg-logo="https://i.imgur.com/bh6hLBo.png",ΕΡΤ NEWS 2
@@ -82,7 +82,7 @@ http://62.1.176.18:8888/extra/index.m3u8
 #EXTINF:-1 group-title="🏛ΑΤΤΙΚΗ" tvg-name="Naftemporikitv" tvg-logo="https://i.imgur.com/LfQbGxa.png",ΝΑΥΤΕΜΠΟΡΙΚΗ TV
 https://telmaco.ascdn.broadpeak.io/nafteboriki/default/index.m3u8
 #EXTINF:-1 group-title="🏛ΑΤΤΙΚΗ" tvg-name="action24" tvg-logo="https://i.imgur.com/X9ysWNd.png",ACTION 24 
-https://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8 | http://speech10.anixa.tv/action24/Action24/mpeg.2ts | https://cdn1.smart-tv-data.com/action24/Action24/mpeg.2ts | webview:https://eurovibesgreece.blogspot.com/2026/11/action24.html
+https://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8 | https://speech10.anixa.tv/action24/Action24/mpeg.2ts | https://cdn1.smart-tv-data.com/action24/Action24/mpeg.2ts | webview:https://eurovibesgreece.blogspot.com/2026/11/action24.html
 #EXTINF:-1 group-title="🏛ΑΤΤΙΚΗ" tvg-name="hightv" tvg-logo="https://i.imgur.com/GHZJGPb.png",HIGH TV
 https://live.streams.ovh/hightv/hightv/playlist.m3u8
 #EXTINF:-1 group-title="🏛ΑΤΤΙΚΗ" tvg-name="kontra" tvg-logo="https://i.imgur.com/Kny4NeR.png",KONTRA CHANNEL
@@ -98,7 +98,7 @@ https://183.giatvcdn.com/ssh101/ssh101/eurotvlive/playlist.m3u8
 #EXTINF:-1 group-title="♖ΚΕΝΤΡ. ΜΑΚΕΔΟΝΙΑ" tvg-name="europeone" tvg-logo="https://i.imgur.com/ZSsXQ1G.png",PONTOS TV
 https://rtmp.win:3842/live/recme1live.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0&Referer=https://rtmp.win/ | https://rtmp.fyi/live-stream-video-widget/recme1/|weballdig
 #EXTINF:-1 group-title="♖ΚΕΝΤΡ. ΜΑΚΕΔΟΝΙΑ" tvg-name="gnomitv" tvg-logo="https://i.imgur.com/TkXmv3c.png",GNOMI TV
-https://live.streams.ovh:8081/gnomitv/index.m3u8 | http://cdn5.smart-tv-data.com/local/gnomitv/manifest.mpd
+https://live.streams.ovh:8081/gnomitv/index.m3u8 | https://cdn5.smart-tv-data.com/local/gnomitv/manifest.mpd
 #EXTINF:-1 group-title="♖ΚΕΝΤΡ. ΜΑΚΕΔΟΝΙΑ" tvg-name="tv100" tvg-logo="https://i.imgur.com/Qx5MEbl.png",TV 100
 https://gwebstream.net/hls/master.m3u8
 #EXTINF:-1 group-title="♖ΚΕΝΤΡ. ΜΑΚΕΔΟΝΙΑ" tvg-id="4e" tvg-logo="https://i.imgur.com/L5kqm86.png",4E
@@ -106,7 +106,7 @@ http://eu2.tv4e.gr:1935/live/myStream.sdp/playlist.m3u8 | webview:https://eurovi
 #EXTINF:-1 group-title="⛰️ΑΝ.ΜΑΚ θΡΑΚΗ" tvg-name="deltatv" tvg-logo="https://i.imgur.com/eW2YGnv.png",ΔΕΛΤΑ TV
 http://81.171.10.42:554/liveD/DStream.sdp/playlist.m3u8 | webview:https://eurovibesgreece.blogspot.com/2026/11/deltatv-youtube.html | webview:https://eurovibesgreece.blogspot.com/2026/10/delta-tv.html
 #EXTINF:-1 group-title="⛰️ΑΝ.ΜΑΚ θΡΑΚΗ" tvg-name="enachannel" tvg-logo="https://i.imgur.com/KO2JtRn.png",ENA CHANNEL
-https://cdn5.smart-tv-data.com/ena/ena_channel/playlist.m3u8 | http://cdn5.smart-tv-data.com/local/ena_channel/mpeg.2ts | http://195.226.218.165/ena/ena_channel/mpeg.2ts | http://195.226.218.165/local/ena_channel/manifest.mpd | webview:https://eurovibesgreece.blogspot.com/2026/11/ena-channel-kavalas.html
+https://cdn5.smart-tv-data.com/ena/ena_channel/playlist.m3u8 | https://cdn5.smart-tv-data.com/local/ena_channel/mpeg.2ts | http://195.226.218.165/ena/ena_channel/mpeg.2ts | http://195.226.218.165/local/ena_channel/manifest.mpd | webview:https://eurovibesgreece.blogspot.com/2026/11/ena-channel-kavalas.html
 #EXTINF:-1 group-title="⛰️ΑΝ.ΜΑΚ θΡΑΚΗ" tvg-name="tileepiloges" tvg-logo="https://i.imgur.com/u1q4ABs.png",ΕΠΙΛΟΓΕΣ TV 
 https://gra1.crystalweb.net:1936/epilogestv/epilogestv/playlist.m3u8
 #EXTINF:-1 group-title="⛰️ΑΝ.ΜΑΚ θΡΑΚΗ" tvg-name="thrakinet" tvg-logo="https://i.imgur.com/KrZrRYY.png",ΘΡΑΚΗ ΝΕΤ TV
@@ -158,7 +158,7 @@ https://av.hellasnet.tv/rst/trt/index.m3u8
 #EXTINF:-1 group-title="🌾ΘΕΣΣΑΛΙΑ" tvg-name="formediatv" tvg-logo="https://i.imgur.com/5fY0m97.png",FORMEDIA TV
 https://ant.32bit.gr:5443/live/streams/for123456.m3u8
 #EXTINF:-1 group-title="🌿ΣΤΕΡΕΑ ΕΛΛΑΔΑ" tvg-name="starke" tvg-logo="https://i.imgur.com/RMIoAkL.png",STAR ΚΕΝΤ.ΕΛΛΑΔΑΣ
-http://telmaco-cdn.akamaized.net/starcgr/default/index.m3u8 | http://195.226.218.165/tvstar/tvstar/mpeg.2ts
+https://telmaco-cdn.akamaized.net/starcgr/default/index.m3u8 | http://195.226.218.165/tvstar/tvstar/mpeg.2ts
 #EXTINF:-1 group-title="🌿ΣΤΕΡΕΑ ΕΛΛΑΔΑ" tvg-name="etv" tvg-logo="https://i.imgur.com/QUcHOcN.png",E TV
 https://neon.streams.gr:8081/epsilontv/index.m3u8 | https://cdn5.smart-tv-data.com/local/epsilontv/manifest.mpd
 #EXTINF:-1 group-title="🐚ΚΡΗΤΗ" tvg-name="krhthtv" tvg-logo="https://i.imgur.com/7u8BIPU.png",ΚΡΗΤΗ TV
