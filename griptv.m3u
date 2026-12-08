@@ -364,7 +364,7 @@ https://fr.crystalweb.net:1936/tvrodopi/tvrodopi/playlist.m3u8
 #EXTINF:-1 group-title="📺WEB TV" tvg-name="edamth" tvg-logo="https://i.imgur.com/I5667Zc.png",ΕΔ TV
 https://gra1.crystalweb.net:1936/tvdelta/tvdelta/playlist.m3u8
 #EXTINF:-1 group-title="📺WEB TV" tvg-logo="https://i.imgur.com/xNqPoEJ.png",DTP TV
-https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/streams/DTP.m3u8 | webview:https://player.twitch.tv/?autoplay=true&channel=dtptvnet&height=100%25&parent=www.dtptv.net&parent=dtptv.net
+https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/streams/DTP.m3u8 | webview:https://player.twitch.tv/?autoplay=true&channel=dtptvnet&height=100%25&parent=www.dtptv.net&parent=dtptv.net&parent=www.allwebtv.top&parent=allwebtv.top&parent=www.allwebtv.eu&parent=allwebtv.eu&parent=www.synergazomenaradiofona.gr&parent=synergazomenaradiofona.gr&parent=www.greek-tv.live&parent=greek-tv.live&parent=www.webinternetradio.net&parent=webinternetradio.net&parent=www.radioapollon.gr&parent=radioapollon.gr&parent=www.radioapollon1242.am&parent=radioapollon1242.am&referrer=https%3A%2F%2Fwww.dtptv.net%2Findex2.html&width=100%25
 #EXTINF:-1 group-title="📺WEB TV" tvg-logo="https://i.imgur.com/tDwQRqb.png",DTA ΑΙΓΙΝΑΣ
 https://webinternetradio.eu:59820/dta.webm?t=1791456141346
 #EXTINF:-1 group-title="📺WEB TV"  tvg-logo="https://i.imgur.com/we3hLKx.png",TOP GEAR CLASSIC
