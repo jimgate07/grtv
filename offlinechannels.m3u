@@ -53,7 +53,8 @@ https://vid1.smartscreen-data.com/ONECHANNELCY/ONECHANNELCY/manifest.mpd|license
 https://mcv2.streams.gr/stream/diamondchannel/index.m3u8
 #EXTINF:-1 group-title="🎵ΜΟΥΣΙΚΗ" tvg-logo="https://i.imgur.com/a3xSkJX.png",JACKSON PALACE TV
 https://rtmp.streams.ovh:8081/jacksonmusictv/index.m3u8
-
+#EXTINF:-1 group-title="🎵ΜΟΥΣΙΚΗ" tvg-logo="https://i.imgur.com/uZuVrh1.png",MGR TV
+https://vod.streams.ovh:3876/live/mgrtvlive.m3u8
 
 #EXTINF:-1 group-title="CINEMA" tvg-logo="https://i.imgur.com/D9mqsMn.png",BCI CINEMA
 https://eu1.vectromdigital.com:1936/bcicinema/bcicinema/playlist.m3u8
