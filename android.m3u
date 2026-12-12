@@ -577,6 +577,8 @@ https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/streams/pakoe
 http://alex9954094.ddns.net:2052/test/test/93
 #EXTINF:-1 group-title="WEB TV" tvg-logo="https://i.imgur.com/pNQJTv5.png",GRECA TV BUP
 http://alex9954094.ddns.net:2052/live/zontano/zontano/93.m3u8
+#EXTINF:-1 group-title="WEB TV" tvg-logo="https://i.imgur.com/2V5ehzb.png",LEONIDIO 24
+https://mcv2.streams.gr/stream/leonidio24/index.m3u8
 #EXTINF:-1 group-title="WEB TV" tvg-logo="https://i.imgur.com/lhPUUfk.png",GAMING LAB
 https://fr.crystalweb.net:1936/gaminglab/gaminglab/playlist.m3u8
 #EXTINF:-1 group-title="WEB TV" tvg-logo="https://i.imgur.com/lhPUUfk.png",GAMING LAB BUP
