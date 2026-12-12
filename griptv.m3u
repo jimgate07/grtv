@@ -441,6 +441,8 @@ https://183.giatvcdn.com/ssh101/ssh101/28061968/playlist.m3u8
 https://ellastvmax.ath.cx/freetv/promo/index.m3u8
 #EXTINF:-1 group-title="📺WEB TV" tvg-logo="https://i.imgur.com/weO7Ehk.png",PLUTON TV ΚΥΠΡΟΥ 
 https://web.onair-radio.eu/plutontv/plutontv/playlist.m3u8
+#EXTINF:-1 group-title="📺WEB TV" tvg-logo="https://i.imgur.com/2V5ehzb.png",LEONIDIO 24
+https://mcv2.streams.gr/stream/leonidio24/index.m3u8
 #EXTINF:-1 group-title="📺WEB TV" tvg-logo="https://i.imgur.com/A9dKXpK.png",OMIKRON TV HD (ΠΙΛΟΤΙΚΗ ΜΕΤΑΔΟΣΗ)
 https://media.omikrontv.gr/live/playlist.m3u8
 #EXTINF:-1 group-title="📺WEB TV" tvg-logo="https://i.imgur.com/lhPUUfk.png",GAMING LAB
