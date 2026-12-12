@@ -120,7 +120,7 @@ https://gra1.crystalweb.net:1936/star/star/playlist.m3u8 | webview:https://eurov
 #EXTINF:-1 group-title="🏞️ΔΥΤ. ΜΑΚΕΔΟΝΙΑ" tvg-id="top" tvg-logo="https://i.imgur.com/7vK8iJN.png",TOP CHANNEL
 https://fr.crystalweb.net:1936/topchannel/topchannel/playlist.m3u8
 #EXTINF:-1 group-title="🏞️ΔΥΤ. ΜΑΚΕΔΟΝΙΑ" tvg-id="flashtv" tvg-logo="https://i.imgur.com/toF5zyo.png",FLASH TV
-https://raw.githubusercontent.com/jimgate07/grtv/master/streams/FlashTV.m3u8 | webview:https://player.twitch.tv/?channel=flashtvofficial2008&parent=www.greekiptvapp.gr | https://flash-tv.gr/live/|weballdig
+https://raw.githubusercontent.com/jimgate07/grtv/master/streams/FlashTV.m3u8 | https://flash-tv.gr/live/|weballdig
 #EXTINF:-1 group-title="🏞️ΔΥΤ. ΜΑΚΕΔΟΝΙΑ" tvg-id="diktyo1" tvg-logo="https://i.imgur.com/VIMCL7k.png",ΔΙΚΤΥΟ1 (MONO TO ΔΕΛΤΙΟ ΕΙΔΗΣΕΩΝ 21:00-22:00)
 webview:https://eurovibesgreece.blogspot.com/2026/10/diktyo1.html | webview:https://eurovibesgreece.blogspot.com/2026/11/diktyo1facebook.html
 #EXTINF:-1 group-title="🌊ΔΥΤ. ΕΛΛΑΔΑ" tvg-name="axelwostv" tvg-logo="https://i.imgur.com/DbDvmup.png",ΑΧΕΛΩΟΣ TV
@@ -186,7 +186,7 @@ webview:https://eurovibesgreece.blogspot.com/2026/10/volcano-tv_02081094755.html
 #EXTINF:-1 group-title="⚓️Β.Α. ΑΙΓΑΙΟΥ" tvg-name="aeolos" tvg-logo="https://i.imgur.com/cxciffB.png",AEOLOS TV
 https://cdn.istoikona.com/aeolostv/live/playlist.m3u8 | https://cdn5.smart-tv-data.com/local/aeolostv/manifest.mpd
 #EXTINF:-1 group-title="⚓️Β.Α. ΑΙΓΑΙΟΥ" tvg-name="alithiatv" tvg-logo="https://i.imgur.com/oI0KCOA.png",ΑΛΗΘΕΙΑ TV (LIVE ΜΟΝΟ 17:00-00:00)
-https://raw.githubusercontent.com/jimgate07/grtv/master/streams/alithiatv.m3u8 | https://www.alithia.gr/tv/live|weballdig | webview:https://player.twitch.tv/?channel=alithiavideo&parent=www.greekiptvapp.gr
+https://raw.githubusercontent.com/jimgate07/grtv/master/streams/alithiatv.m3u8 | https://www.alithia.gr/tv/live|weballdig
 #EXTINF:-1 group-title="🌍ΔΙΕΘΝΗ ΔΙΚΤΥΑ" tvg-name="ertworld" tvg-logo="https://i.imgur.com/9QZjC3x.png",ΕΡΤ COSMOS
 https://ert-live.ascdn.broadpeak.io/bpk-tv/ERTCosmos/default/index.m3u8 | https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8 | http://hbbtvapp.ert.gr/stream.php/v/vid_ertworld_mpeg.2ts | https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos_Cyprus/default/index.m3u8
 #EXTINF:-1 group-title="🌍ΔΙΕΘΝΗ ΔΙΚΤΥΑ" tvg-name="ertworld" tvg-logo="https://i.imgur.com/9QZjC3x.png",ΕΡΤ COSMOS (ΚΥΠΡΟΥ)
@@ -348,9 +348,9 @@ http://eu2.tv4e.gr:1935/live/myStream.sdp/playlist.m3u8 | webview:https://eurovi
 #EXTINF:-1 group-title="⛪ΕΚΚΛΗΣΙΑΣΤΙΚΑ" tvg-name="lychnos" tvg-logo="https://i.imgur.com/d6gaydU.png",ΛΥΧΝΟΣ
 https://thor.mental-media.gr:19360/imp/imp.m3u8 | webview:https://eurovibesgreece.blogspot.com/2026/10/lychnostv.html
 #EXTINF:-1 group-title="⛪ΕΚΚΛΗΣΙΑΣΤΙΚΑ" tvg-logo="https://i.imgur.com/aCehw3g.png",ΟΡΘΟΔΟΞΙΑ TV
-https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/streams/Orthodoxia_Radio_TV.m3u8 | webview:https://player.twitch.tv/?channel=orthodoxiaradio&parent=www.greekiptvapp.gr
+https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/streams/Orthodoxia_Radio_TV.m3u8
 #EXTINF:-1 group-title="⛪ΕΚΚΛΗΣΙΑΣΤΙΚΑ" tvg-logo="https://i.imgur.com/i3722M9.png",ΦΑΡΟΣ TV
-https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/streams/farostvchurch.m3u8 | webview:https://player.twitch.tv/?channel=farostv1959&parent=www.greekiptvapp.gr
+https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/streams/farostvchurch.m3u8
 #EXTINF:-1 group-title="⛪ΕΚΚΛΗΣΙΑΣΤΙΚΑ" tvg-logo="https://i.imgur.com/1DgaC6p.png",ΔΙΨΩ TV
 https://live.cast-control.eu/ekpdipso/ekpdipso/chunklist_w1039152407.m3u8
 #EXTINF:-1 group-title="⛪ΕΚΚΛΗΣΙΑΣΤΙΚΑ" tvg-logo="https://i.imgur.com/vFC5dpz.png",ΦΩΣ TV
@@ -364,7 +364,7 @@ https://fr.crystalweb.net:1936/tvrodopi/tvrodopi/playlist.m3u8
 #EXTINF:-1 group-title="📺WEB TV" tvg-name="edamth" tvg-logo="https://i.imgur.com/I5667Zc.png",ΕΔ TV
 https://gra1.crystalweb.net:1936/tvdelta/tvdelta/playlist.m3u8
 #EXTINF:-1 group-title="📺WEB TV" tvg-logo="https://i.imgur.com/xNqPoEJ.png",DTP TV
-https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/streams/DTP.m3u8 | webview:https://player.twitch.tv/?channel=dtptvnet&parent=www.greekiptvapp.gr
+https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/streams/DTP.m3u8
 #EXTINF:-1 group-title="📺WEB TV" tvg-logo="https://i.imgur.com/tDwQRqb.png",DTA ΑΙΓΙΝΑΣ
 https://webinternetradio.eu:59820/dta.webm?t=1791456141346
 #EXTINF:-1 group-title="📺WEB TV"  tvg-logo="https://i.imgur.com/we3hLKx.png",TOP GEAR CLASSIC
@@ -434,7 +434,7 @@ https://rtmp.streams.ovh:8081/escapemedia/index.m3u8
 #EXTINF:-1 group-title="📺WEB TV" tvg-logo="https://i.imgur.com/tMuefDo.png",NEXT MEDIA TV
 https://mcv.streams.gr/stream/argolidasportstv/index.m3u8
 #EXTINF:-1 group-title="📺WEB TV" tvg-logo="https://i.imgur.com/THpDcdE.png",ΠΑΚΟΕ TV
-https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/streams/pakoe.m3u8 | webview:https://player.twitch.tv/?channel=pakoestream&parent=www.greekiptvapp.gr
+https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/streams/pakoe.m3u8
 #EXTINF:-1 group-title="📺WEB TV" tvg-logo="https://i.imgur.com/z00S2GJ.png",PYLOS TV
 https://183.giatvcdn.com/ssh101/ssh101/28061968/playlist.m3u8
 #EXTINF:-1 group-title="📺WEB TV" tvg-logo="https://i.imgur.com/3Gy3JyZ.png",ELLAS WORLD
