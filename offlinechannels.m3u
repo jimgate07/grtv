@@ -57,6 +57,10 @@ https://vod.streams.ovh:3876/live/mgrtvlive.m3u8
 http://hbbtvapp.ert.gr/stream.php/v/vid_ertnews_mpeg.2ts
 #EXTINF:-1 group-title="🎥ΤΑΙΝΙΕΣ ΣΕΙΡΕΣ" tvg-logo="https://i.imgur.com/Lzkw32k.png",NET TV TORONTO HD
 https://eu1.streams.gr:8081/netvtoronto/index.m3u8
+#EXTINF:-1 group-title="📺WEB TV" tvg-logo="https://i.imgur.com/3Gy3JyZ.png",ELLAS WORLD
+https://ellastvmax.ath.cx/freetv/promo/index.m3u8
+
+
 
 #EXTINF:-1 group-title="CINEMA" tvg-logo="https://i.imgur.com/D9mqsMn.png",BCI CINEMA
 https://eu1.vectromdigital.com:1936/bcicinema/bcicinema/playlist.m3u8
