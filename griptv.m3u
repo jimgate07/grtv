@@ -188,7 +188,7 @@ http://cdn5.smart-tv-data.com/best/besttv/best/mpeg.2ts
 #EXTINF:-1 group-title="📡HYBRID" tvg-logo="https://i.imgur.com/ljD846h.png",BEST TV HYBRID 2
 http://cdn5.smart-tv-data.com/best/hybrid2/best/mpeg.2ts
 #EXTINF:-1 group-title="🌍ΔΙΕΘΝΗ ΔΙΚΤΥΑ" tvg-name="ertworld" tvg-logo="https://i.imgur.com/9QZjC3x.png",ΕΡΤ COSMOS
-https://ert-live.ascdn.broadpeak.io/bpk-tv/ERTCosmos/default/index.m3u8 | https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8 | http://hbbtvapp.ert.gr/stream.php/v/vid_ertworld_mpeg.2ts | https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos_Cyprus/default/index.m3u8
+https://ert-live.ascdn.broadpeak.io/bpk-tv/ERTCosmos/default/index.m3u8 | https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8 | http://195.226.218.10/vid/ertworld/mpeg.2ts | https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos_Cyprus/default/index.m3u8
 #EXTINF:-1 group-title="🌍ΔΙΕΘΝΗ ΔΙΚΤΥΑ" tvg-name="ertworld" tvg-logo="https://i.imgur.com/9QZjC3x.png",ΕΡΤ COSMOS (ΚΥΠΡΟΥ)
 https://ert-live.ascdn.broadpeak.io/bpk-tv/ERTCosmos_Cyprus/default/index.m3u8 | https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos_Cyprus/default/index.m3u8
 #EXTINF:-1 group-title="🌍ΔΙΕΘΝΗ ΔΙΚΤΥΑ" tvg-logo="https://i.imgur.com/AazwSEQ.png",STAR INTERNATIONAL 
@@ -439,8 +439,6 @@ https://mcv.streams.gr/stream/argolidasportstv/index.m3u8
 https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/streams/pakoe.m3u8
 #EXTINF:-1 group-title="📺WEB TV" tvg-logo="https://i.imgur.com/z00S2GJ.png",PYLOS TV
 https://183.giatvcdn.com/ssh101/ssh101/28061968/playlist.m3u8
-#EXTINF:-1 group-title="📺WEB TV" tvg-logo="https://i.imgur.com/3Gy3JyZ.png",ELLAS WORLD
-https://ellastvmax.ath.cx/freetv/promo/index.m3u8
 #EXTINF:-1 group-title="📺WEB TV" tvg-logo="https://i.imgur.com/weO7Ehk.png",PLUTON TV ΚΥΠΡΟΥ 
 https://web.onair-radio.eu/plutontv/plutontv/playlist.m3u8
 #EXTINF:-1 group-title="📺WEB TV" tvg-logo="https://i.imgur.com/2V5ehzb.png",LEONIDIO 24
