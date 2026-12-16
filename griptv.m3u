@@ -215,6 +215,8 @@ https://livestream.siliconweb.com/live/kissfm/index.m3u8
 http://tv.nrg91.gr:1935/onweb/live/master.m3u8
 #EXTINF:-1 group-title="🎵ΜΟΥΣΙΚΗ" tvg-logo="https://i.imgur.com/XkjxWv8.png",ΚΛΙΚ TV
 https://cdn.istoikona.com/klikfmcy/klikfmcyprus/playlist.m3u8 | http://cdn.onestreaming.com/klikfmcy/klikfmcyprus/playlist.m3u8
+#EXTINF:-1 group-title="🎵ΜΟΥΣΙΚΗ" tvg-logo="https://i.imgur.com/k2na22s.png",MUSIC HITS TV
+https://musichitstvlive.starwebradiogr.workers.dev/live.m3u8
 #EXTINF:-1 group-title="🎵ΜΟΥΣΙΚΗ" tvg-logo="https://i.imgur.com/NlN4lmc.png",BARAZA TV HD GREEK HITS
 https://eco.streams.ovh:8081/barazatv/index.m3u8
 #EXTINF:-1 group-title="🎵ΜΟΥΣΙΚΗ" tvg-logo="https://i.imgur.com/NlN4lmc.png",BARAZA TV RELAX
