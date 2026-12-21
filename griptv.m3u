@@ -448,4 +448,4 @@ https://mcv2.streams.gr/stream/leonidio24/index.m3u8
 #EXTINF:-1 group-title="📺WEB TV" tvg-logo="https://i.imgur.com/A9dKXpK.png",OMIKRON TV HD (ΠΙΛΟΤΙΚΗ ΜΕΤΑΔΟΣΗ)
 https://media.omikrontv.gr/live/playlist.m3u8
 #EXTINF:-1 group-title="📺WEB TV" tvg-logo="https://i.imgur.com/lhPUUfk.png",GAMING LAB
-https://fr.crystalweb.net:1936/gaminglab/gaminglab/playlist.m3u8 | https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/streams/gaminglabtv.m3u8 | http://176.65.153.4:8301/play/a05n/index.m3u8?:8888/udp
+https://fr.crystalweb.net:1936/gaminglab/gaminglab/playlist.m3u8 | https://raw.githubusercontent.com/jimgate07/grtv/refs/heads/master/streams/gaminglabtv.m3u8 | http://176.65.153.4:8301/play/a05n?:8888/udp
