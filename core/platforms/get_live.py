@@ -1,82 +1,65 @@
 import re
-import time
-import urllib.request
+from playwright.sync_api import sync_playwright
 
-CHANNELS = {
-    "epirustv1": "epirustv1",
-    "supertvkorinthos": "supertvkorinthos",
-    "corfuchannel": "corfuchannel",
-    "ilektratv": "100063542305429",
-    "lychnos": "lychnos",
-    "astratelevision": "astratelevision",
-    "deltatv.gr": "deltatv.gr",
-    "mesogeiostv": "mesogeiostv",
-    "vimatv": "100063980712662",
-    "centertv": "centertv",
-    "tv4egr": "tv4egr",
-    "starvoreiouellados": "100063815432884",
-    "besttv": "bestkalamata",
-    "verginacy": "Verginatvcy.cy",
-    "tharriTV": "tharriTV",
-    "diktyo1": "diktyo1",
-    "volcanotv": "100064220132182",
-}
+PAGE_ID = "supertvkorinthos"
+URL = f"https://www.facebook.com/{PAGE_ID}/live/"
 
-def get_stream_id(page_id):
-    proxy_api = f"https://r.jina.ai/https://www.facebook.com/{page_id}/live/"
-
-    headers = {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-    }
+def get_stream_id_playwright(page_id=PAGE_ID):
+    url = f"https://www.facebook.com/{page_id}/live/"
 
     try:
-        req = urllib.request.Request(proxy_api, headers=headers)
-        with urllib.request.urlopen(req, timeout=20) as response:
-            content = response.read().decode("utf-8", errors="ignore")
+        with sync_playwright() as p:
+            browser = p.chromium.launch(headless=True)
+            context = browser.new_context(
+                locale="el-GR",
+                user_agent=(
+                    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                    "AppleWebKit/537.36 (KHTML, like Gecko) "
+                    "Chrome/124.0.0.0 Safari/537.36"
+                ),
+            )
+            page = context.new_page()
+            page.goto(url, wait_until="domcontentloaded", timeout=30000)
+            page.wait_for_timeout(5000)
 
-            lower = content.lower()
-            if "captcha" in lower or "markdown content:\n" in lower and content.strip().endswith("Markdown Content:"):
-                print(f"[{page_id}] Μπλοκάρισμα/CAPTCHA από το Facebook.")
-                return None, True
+            final_url = page.url
+            html = page.content()
+            text = page.inner_text("body")
+            browser.close()
 
-            patterns = [
-                r"/videos/(\d{10,20})",
-                r"/watch/\?v=(\d{10,20})",
-                r"videos/.*?/(\d{10,20})",
-            ]
+        blocked = any(
+            k in text.lower()
+            for k in ["captcha", "checkpoint", "log in", "sign up", "σύνδεση"]
+        )
 
-            for pattern in patterns:
-                matches = re.findall(pattern, content)
-                if matches:
-                    unique_ids = [m for m in matches if m.isdigit() and m != page_id]
-                    unique_ids = list(dict.fromkeys(unique_ids))
-                    if unique_ids:
-                        print(f"[{page_id}] Εντοπίστηκε ενεργό Live ID: {unique_ids[0]}")
-                        return unique_ids[0], False
+        patterns = [
+            r"/videos/(\d{10,20})",
+            r"/watch/\?v=(\d{10,20})",
+            r"videos/.*?/(\d{10,20})",
+            r"/live/(\d{10,20})",
+        ]
 
-            print(f"[{page_id}] Δεν βρέθηκε ενεργό live ID.")
-            return None, False
+        matches = []
+        for pattern in patterns:
+            matches.extend(re.findall(pattern, html + " " + final_url))
+
+        unique_ids = [m for m in dict.fromkeys(matches) if m.isdigit() and m != page_id]
+
+        print(f"Final URL: {final_url}")
+        print(f"Blocked/Login hint: {blocked}")
+        print(f"Found IDs: {unique_ids[:5]}")
+
+        return (unique_ids[0] if unique_ids else None), blocked
 
     except Exception as e:
-        print(f"[{page_id}] Σφάλμα σύνδεσης: {e}")
+        print(f"[{page_id}] Σφάλμα: {e}")
         return None, True
 
 if __name__ == "__main__":
-    for filename_key, page_id in CHANNELS.items():
-        print(f"Έλεγχος για τη σελίδα: {page_id}...")
-        stream_id, blocked = get_stream_id(page_id)
-
-        filename = f"{filename_key}.txt"
-        if stream_id:
-            with open(filename, "w", encoding="utf-8") as f:
-                f.write(stream_id)
-            print(f"-> Αποθηκεύτηκε στο {filename}\n")
-        elif blocked:
-            print(f"-> Κόλλησε σε μπλοκάρισμα. Το {filename} έμεινε ως είχε.\n")
-        else:
-            with open(filename, "w", encoding="utf-8") as f:
-                f.write("")
-            print(f"-> Δεν υπάρχει live. Το αρχείο {filename} καθαρίστηκε.\n")
-
-        time.sleep(2)
+    stream_id, blocked = get_stream_id_playwright()
+    if stream_id:
+        print(f"-> Εντοπίστηκε Live ID: {stream_id}")
+    elif blocked:
+        print("-> Μπλοκάρισμα/login. Το αρχείο έμεινε ως είχε.")
+    else:
+        print("-> Δεν βρέθηκε Live ID.")
