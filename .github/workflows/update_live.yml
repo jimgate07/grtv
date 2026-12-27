@@ -1,29 +1,57 @@
 name: Update Facebook Live ID
 
 on:
+  schedule:
+    - cron: '5 13 * * *'
+    - cron: '35 18 * * *'
+    - cron: '5 20 * * *'
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   update-id:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
       - name: Set up Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
+      - name: Snapshot existing IDs
+        run: |
+          mkdir -p /tmp/prev_ids
+          cp -f core/platforms/*.txt /tmp/prev_ids/ 2>/dev/null || true
+
       - name: Run script to get live ID
         run: |
+          sleep $((RANDOM % 20 + 5))
           cd ./core/platforms/
           python get_live.py
+
+      - name: Restore any emptied files (CAPTCHA/block guard)
+        run: |
+          for f in core/platforms/*.txt; do
+            [ -e "$f" ] || continue
+            base=$(basename "$f")
+            if [ ! -s "$f" ] && [ -s "/tmp/prev_ids/$base" ]; then
+              echo "Restoring $base (empty after run, likely blocked)"
+              cp "/tmp/prev_ids/$base" "$f"
+            fi
+          done
 
       - name: Commit and push if changed
         run: |
           git config --global user.name "GitHub Action"
           git config --global user.email "action@github.com"
           git add core/platforms/*.txt
-          git commit -m "Auto-update live IDs" || exit 0
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "Auto-update live IDs"
           git push
