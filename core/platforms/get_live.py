@@ -23,7 +23,11 @@ def get_stream_id(page_id):
         req = urllib.request.Request(proxy_api, headers=headers)
         with urllib.request.urlopen(req, timeout=20) as response:
             content = response.read().decode('utf-8', errors='ignore')
-            
+            print(f"[{page_id}] HTTP Status: {response.status} | Μήκος: {len(content)}")
+            print(f"[{page_id}] Αρχή απάντησης:\n{content[:400]!r}")
+            lower = content.lower()
+            found = [w for w in ["captcha", "checkpoint", "login", "log in", "σύνδεση", "live", "/videos/"] if w in lower]
+            print(f"[{page_id}] Βρέθηκαν δείκτες: {found}")
             patterns = [
                 r'/videos/(\d{10,20})',
                 r'/watch/\?v=(\d{10,20})',
