@@ -2,7 +2,10 @@ import re
 import urllib.request
 
 CHANNELS = {
-    "CORFUTVNEWS": "CORFUTVNEWS",
+    "supertvkorinthos": "supertvkorinthos",
+    "tharriTV": "tharriTV",
+    "diktyo1": "diktyo1",
+    "volcanotv": "100064220132182"
 }
 
 def get_stream_id(page_id):
