@@ -28,6 +28,9 @@ def get_stream_id(page_id):
             lower = content.lower()
             found = [w for w in ["captcha", "checkpoint", "login", "log in", "σύνδεση", "live", "/videos/"] if w in lower]
             print(f"[{page_id}] Βρέθηκαν δείκτες: {found}")
+            if "requiring captcha" in lower or ("markdown content:\n\n" in lower and len(content.strip()) < 300):
+                print(f"[{page_id}] Μπλόκο CAPTCHA από το proxy/Facebook.")
+                return "ERROR", None
             patterns = [
                 r'/videos/(\d{10,20})',
                 r'/watch/\?v=(\d{10,20})',
