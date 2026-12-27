@@ -5,23 +5,9 @@ import urllib.parse
 # Ορίζεις εδώ τα κανάλια που θέλεις να παρακολουθείς
 # Το κλειδί είναι το όνομα του αρχείου/σελίδας
 CHANNELS = {
-    "epirustv1": "epirustv1",
-    "supertvkorinthos": "supertvkorinthos",
-    "corfuchannel": "corfuchannel",
-    "ilektratv": "100063542305429",
-    "lychnos": "lychnos",
-    "astratelevision": "astratelevision",
-    "deltatv.gr": "deltatv.gr",
-    "mesogeiostv": "mesogeiostv",
-    "vimatv": "100063980712662",
-    "centertv": "centertv",
-    "tv4egr": "tv4egr",
-    "starvoreiouellados": "100063815432884",
-    "besttv": "bestkalamata",
-    "verginacy": "Verginatvcy.cy",
-    "tharriTV": "tharriTV",
-    "diktyo1": "diktyo1",
-    "volcanotv": "100064220132182"
+    "CORFUTVNEWS": "CORFUTVNEWS",
+   
+   
 }
 
 def get_stream_id(page_id):
