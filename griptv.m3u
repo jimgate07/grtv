@@ -40,7 +40,7 @@ https://l1.cloudskep.com/omegatv/omcy/playlist.m3u8 | https://www.omegatv.com.cy
 #EXTINF:-1 group-title="🇨🇾ΚΥΠΡΙΑKA" tvg-name="alphacy" tvg-logo="https://i.imgur.com/1jU8bGa.png",ALPHA ΚΥΠΡΟΥ   
 https://www.alphacyprus.com.cy/live#rmpPlayer|weballdig
 #EXTINF:-1 group-title="🇨🇾ΚΥΠΡΙΑKA" tvg-name="berginacy" tvg-logo="https://i.imgur.com/ap2UIzu.png",ΒΕΡΓΙΝΑ TV ΚΥΠΡΟΥ
-https://verginanews.gr:8443/hls_live/stream2.m3u8 | webview:https://eurovibesgreece.blogspot.com/2026/11/vergina-tv-cyprus.html
+https://verginanews.gr:8443/hls_live/stream2.m3u8
 #EXTINF:-1 group-title="🇨🇾ΚΥΠΡΙΑKA" tvg-name="plustv" tvg-logo="https://i.imgur.com/LZXDTGF.png",PLUS TV
 https://vid1.smartscreen-data.com/PLUS/PLUS/manifest.mpd|license_type=clearkey&license_key=11111111000000000033555555555555:472e7eee2ad8dd1f9ec537ee545d8b5f
 #EXTINF:-1 group-title="🏛ΑΤΤΙΚΗ" tvg-name="art" tvg-logo="https://i.imgur.com/C3H8Miw.png",APT TV ΑΤΤΙΚΗΣ
@@ -78,9 +78,9 @@ https://live.streams.ovh:8081/gnomitv/index.m3u8 | https://cdn5.smart-tv-data.co
 #EXTINF:-1 group-title="♖ΚΕΝΤΡ. ΜΑΚΕΔΟΝΙΑ" tvg-name="tv100" tvg-logo="https://i.imgur.com/Qx5MEbl.png",TV 100
 https://gwebstream.net/hls/master.m3u8
 #EXTINF:-1 group-title="♖ΚΕΝΤΡ. ΜΑΚΕΔΟΝΙΑ" tvg-name="4e" tvg-logo="https://i.imgur.com/L5kqm86.png",4E
-http://eu2.tv4e.gr:1935/live/myStream.sdp/playlist.m3u8 | webview:https://eurovibesgreece.blogspot.com/2026/11/4e-youtube.html | webview:https://eurovibesgreece.blogspot.com/2026/11/4e-tv.html
+http://eu2.tv4e.gr:1935/live/myStream.sdp/playlist.m3u8 | webview:https://eurovibesgreece.blogspot.com/2026/11/4e-youtube.html
 #EXTINF:-1 group-title="⛰️ΑΝ.ΜΑΚ θΡΑΚΗ" tvg-name="deltatv" tvg-logo="https://i.imgur.com/eW2YGnv.png",ΔΕΛΤΑ TV
-http://81.171.10.42/liveD/DStream.sdp/playlist.m3u8 | webview:https://eurovibesgreece.blogspot.com/2026/11/deltatv-youtube.html | webview:https://eurovibesgreece.blogspot.com/2026/10/delta-tv.html
+http://81.171.10.42/liveD/DStream.sdp/playlist.m3u8 | webview:https://eurovibesgreece.blogspot.com/2026/11/deltatv-youtube.html
 #EXTINF:-1 group-title="⛰️ΑΝ.ΜΑΚ θΡΑΚΗ" tvg-name="enachannel" tvg-logo="https://i.imgur.com/KO2JtRn.png",ENA CHANNEL
 https://cdn5.smart-tv-data.com/ena/ena_channel/playlist.m3u8 | https://cdn5.smart-tv-data.com/local/ena_channel/mpeg.2ts | http://195.226.218.165/ena/ena_channel/mpeg.2ts | http://195.226.218.165/local/ena_channel/manifest.mpd | webview:https://eurovibesgreece.blogspot.com/2026/11/ena-channel-kavalas.html
 #EXTINF:-1 group-title="⛰️ΑΝ.ΜΑΚ θΡΑΚΗ" tvg-name="tileepiloges" tvg-logo="https://i.imgur.com/u1q4ABs.png",ΕΠΙΛΟΓΕΣ TV 
@@ -90,29 +90,29 @@ https://cdn.onestreaming.com/thrakinettv/thrakinettv/playlist.m3u8 | https://cdn
 #EXTINF:-1 group-title="⛰️ΑΝ.ΜΑΚ θΡΑΚΗ" tvg-name="alfa" tvg-logo="https://i.imgur.com/QXSZRuq.png",ALFA
 https://av.hellasnet.tv/rst/alf/index.m3u8
 #EXTINF:-1 group-title="⛰️ΑΝ.ΜΑΚ θΡΑΚΗ" tvg-name="centertv" tvg-logo="https://i.imgur.com/GyG8sm3.png",CENTER TV
-https://eu1.streams.gr:8081/centertv/index.m3u8 | webview:https://eurovibesgreece.blogspot.com/2026/10/center-tv.html
+https://eu1.streams.gr:8081/centertv/index.m3u8
 #EXTINF:-1 group-title="⛰️ΑΝ.ΜΑΚ θΡΑΚΗ" tvg-name="starbe" tvg-logo="https://i.imgur.com/5kJDAkS.png",STAR B.E.
-https://gra1.crystalweb.net:1936/star/star/playlist.m3u8 | webview:https://eurovibesgreece.blogspot.com/2026/11/star-voreiou-ellados.html
+https://gra1.crystalweb.net:1936/star/star/playlist.m3u8
 #EXTINF:-1 group-title="🏞️ΔΥΤ. ΜΑΚΕΔΟΝΙΑ" tvg-name="topchannel" tvg-logo="https://i.imgur.com/7vK8iJN.png",TOP CHANNEL
 https://fr.crystalweb.net:1936/topchannel/topchannel/playlist.m3u8
 #EXTINF:-1 group-title="🏞️ΔΥΤ. ΜΑΚΕΔΟΝΙΑ" tvg-name="flashtv" tvg-logo="https://i.imgur.com/toF5zyo.png",FLASH TV
 https://raw.githubusercontent.com/jimgate07/grtv/master/streams/FlashTV.m3u8 | https://flash-tv.gr/live/|weballdig
 #EXTINF:-1 group-title="🏞️ΔΥΤ. ΜΑΚΕΔΟΝΙΑ" tvg-name="diktyo1" tvg-logo="https://i.imgur.com/VIMCL7k.png",ΔΙΚΤΥΟ1 (MONO TO ΔΕΛΤΙΟ ΕΙΔΗΣΕΩΝ 21:00-22:00)
-webview:https://eurovibesgreece.blogspot.com/2026/10/diktyo1.html | webview:https://eurovibesgreece.blogspot.com/2026/11/diktyo1facebook.html
+webview:https://eurovibesgreece.blogspot.com/2026/10/diktyo1.html
 #EXTINF:-1 group-title="🌊ΔΥΤ. ΕΛΛΑΔΑ" tvg-name="axelwostv" tvg-logo="https://i.imgur.com/DbDvmup.png",ΑΧΕΛΩΟΣ TV
 https://acheloostv.streamings.gr/live/stream/index.m3u8
 #EXTINF:-1 group-title="🌊ΔΥΤ. ΕΛΛΑΔΑ" tvg-name="vimatv" tvg-logo="https://i.imgur.com/ZiHfDLS.png",ΒΗΜΑ TV
-https://fr.crystalweb.net:1936/vima/vima/playlist.m3u8 | webview:https://eurovibesgreece.blogspot.com/2026/10/vima-tv.html
+https://fr.crystalweb.net:1936/vima/vima/playlist.m3u8
 #EXTINF:-1 group-title="🌊ΔΥΤ. ΕΛΛΑΔΑ" tvg-name="epirustv1" tvg-logo="https://i.imgur.com/6PovX6q.png",ΗΠΕΙΡΟΣ TV1
 https://rtmp.win:3929/live/epiruslive.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36&Referer=https://rtmp.win/ | https://rtmp.fyi/live-stream-video-widget/epirus/|weballdig | webview:https://eurovibesgreece.blogspot.com/2026/10/tv1.html
 #EXTINF:-1 group-title="🌊ΔΥΤ. ΕΛΛΑΔΑ" tvg-name="arttv" tvg-logo="https://i.imgur.com/IUDvUwa.png",ART TV (ΑΡΤΑΣ)
 https://rtmp.win:3218/live/arttvgr2live.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36&Referer=https://p1.dos.pm/ | https://p1.dos.pm/arttv/|weballdig
 #EXTINF:-1 group-title="🌊ΔΥΤ. ΕΛΛΑΔΑ" tvg-name="corfutv" tvg-logo="https://i.imgur.com/HzpFsT5.png",CORFU CHANNEL
-https://itv.streams.ovh:1936/corfuchannel/corfuchannel/playlist.m3u8 | webview:https://eurovibesgreece.blogspot.com/2026/10/corfu-channel.html
+https://itv.streams.ovh:1936/corfuchannel/corfuchannel/playlist.m3u8
 #EXTINF:-1 group-title="🏺ΠΕΛΟΠΟΝΝΗΣΟΣ" tvg-name="hlektratv" tvg-logo="https://i.imgur.com/Ovl7Omf.png",ΗΛΕΚΤΡΑ TV
-https://183.giatvcdn.com/giatv/giatv-hlektratv/hlektratv/playlist.m3u8 | webview:https://eurovibesgreece.blogspot.com/2026/11/tv-youtube_01459028385.html | webview:https://eurovibesgreece.blogspot.com/2026/10/tv.html
+https://183.giatvcdn.com/giatv/giatv-hlektratv/hlektratv/playlist.m3u8 | webview:https://eurovibesgreece.blogspot.com/2026/11/tv-youtube_01459028385.html
 #EXTINF:-1 group-title="🏺ΠΕΛΟΠΟΝΝΗΣΟΣ" tvg-name="lychnos" tvg-logo="https://i.imgur.com/d6gaydU.png",ΛΥΧΝΟΣ
-https://thor.mental-media.gr:19360/imp/imp.m3u8 | webview:https://eurovibesgreece.blogspot.com/2026/10/lychnostv.html | webview:https://eurovibesgreece.blogspot.com/2026/10/lychnostvface.html
+https://thor.mental-media.gr:19360/imp/imp.m3u8 | webview:https://eurovibesgreece.blogspot.com/2026/10/lychnostv.html
 #EXTINF:-1 group-title="🏺ΠΕΛΟΠΟΝΝΗΣΟΣ" tvg-name="mesogeiostv" tvg-logo="https://i.imgur.com/daTOPNt.png",ΜΕΣΟΓΕΙΟΣ TV
 https://rtmp.win:3793/live/mesogeiostvlive.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36&Referer=https://p1.dos.pm/ | https://p1.dos.pm/mesogeiostv82s/|weballdig | webview:https://eurovibesgreece.blogspot.com/2026/10/mesogeios-tv.html
 #EXTINF:-1 group-title="🏺ΠΕΛΟΠΟΝΝΗΣΟΣ" tvg-name="ort" tvg-logo="https://i.imgur.com/0NwlJXS.png",ORT TV
@@ -124,7 +124,7 @@ https://stream.ioniantv.gr/ionian/live_abr/playlist.m3u8 | https://cdn5.smart-tv
 #EXTINF:-1 group-title="🏺ΠΕΛΟΠΟΝΝΗΣΟΣ" tvg-name="lepanto" tvg-logo="https://i.imgur.com/0KlSJ7m.png",LEPANTO
 https://fr.crystalweb.net:1936/lepantotv/lepantotv/playlist.m3u8
 #EXTINF:-1 group-title="🏺ΠΕΛΟΠΟΝΝΗΣΟΣ" tvg-name="super" tvg-logo="https://i.imgur.com/64TY2mT.png",SUPER TV (LIVE ΜΟΝΟ 18:30-21:00)
-webview:https://eurovibesgreece.blogspot.com/2026/10/super-tv-facebook.html | webview:https://eurovibesgreece.blogspot.com/2026/10/supert.html
+webview:https://eurovibesgreece.blogspot.com/2026/10/supert.html
 #EXTINF:-1 group-title="🌾ΘΕΣΣΑΛΙΑ" tvg-name="thessaliatv" tvg-logo="https://i.imgur.com/tqolXjD.png",ΘΕΣΣΑΛΙΑ ΤΗΛΕΟΡΑΣΗ
 https://thessaliachannel.gr:3850/live/thesstvlive.m3u8|User-Agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Mobile Safari/537.36 EdgA/142.0.0.0&Referer=https://www.thessaliatv.gr/live | https://live.thessaliatv.gr/live-stream-video-widget/thesstv|weballdig | https://www.thessaliatv.gr/live/|weballdig
 #EXTINF:-1 group-title="🌾ΘΕΣΣΑΛΙΑ" tvg-name="astratv" tvg-logo="https://i.imgur.com/dldI5FS.png",ASTRA TV
@@ -153,12 +153,8 @@ https://live.cast-control.eu/samiaki/samiaki/playlist.m3u8
 https://eu1.streams.gr:8081/kostv/index.m3u8
 #EXTINF:-1 group-title="🏝️ΔΩΔ/ΣΟΥ ΣΑΜΟΣ" tvg-name="kosmos" tvg-logo="https://i.imgur.com/NrXQOE7.png",KOSMOS TV
 https://gra1.crystalweb.net:1936/tvkosmos/tvkosmos/playlist.m3u8
-#EXTINF:-1 group-title="🏝️ΔΩΔ/ΣΟΥ ΣΑΜΟΣ" tvg-name="tharri" tvg-logo="https://i.imgur.com/3j5xrdy.png",ΘΑΡΡΙ TV (ΔΕΝ ΕΚΠΕΜΠΕΙ 24/7)
-webview:https://eurovibesgreece.blogspot.com/2026/11/tharri-tv.html
 #EXTINF:-1 group-title="🚢ΚΥΚΛΑΔΕΣ" tvg-name="syrostv1" tvg-logo="https://i.imgur.com/ev6HQr0.png",SYROS TV1
 https://eco.streams.ovh:1936/syrostv1/syrostv1/playlist.m3u8 | https://cdn5.smart-tv-data.com/local/syrostv1/manifest.mpd
-#EXTINF:-1 group-title="🚢ΚΥΚΛΑΔΕΣ" tvg-name="volcano" tvg-logo="https://i.imgur.com/DsrUKRY.png",VOLCANO TV (ΜΟΝΟ ΤΟ ΔΕΛΤΙΟ ΕΙΔΗΣΕΩΝ 13:00-14:00)
-webview:https://eurovibesgreece.blogspot.com/2026/10/volcano-tv_02081094755.html
 #EXTINF:-1 group-title="⚓️Β.Α. ΑΙΓΑΙΟΥ" tvg-name="aeolos" tvg-logo="https://i.imgur.com/cxciffB.png",AEOLOS TV
 https://cdn.istoikona.com/aeolostv/live/playlist.m3u8 | https://cdn5.smart-tv-data.com/local/aeolostv/manifest.mpd
 #EXTINF:-1 group-title="⚓️Β.Α. ΑΙΓΑΙΟΥ" tvg-name="alithiatv" tvg-logo="https://i.imgur.com/oI0KCOA.png",ΑΛΗΘΕΙΑ TV (LIVE ΜΟΝΟ 17:00-00:00)
@@ -352,7 +348,7 @@ webview:https://eurovibesgreece.blogspot.com/2026/10/pemptousia%20tv.html
 #EXTINF:-1 group-title="⛪ΕΚΚΛΗΣΙΑΣΤΙΚΑ" tvg-logo="https://i.imgur.com/A9K7zqS.png",ΑΓΙΟΣ ΙΩΑΝΝΗΣ ΜΑΝΤΟΥΔΙΟΥ
 https://mcv.streams.gr/stream/agiosioannistheologoslivetv/index.m3u8
 #EXTINF:-1 group-title="⛪ΕΚΚΛΗΣΙΑΣΤΙΚΑ" tvg-name="4e" tvg-logo="https://i.imgur.com/L5kqm86.png",4E
-http://eu2.tv4e.gr:1935/live/myStream.sdp/playlist.m3u8 | webview:https://eurovibesgreece.blogspot.com/2026/11/4e-youtube.html | webview:https://eurovibesgreece.blogspot.com/2026/11/4e-tv.html
+http://eu2.tv4e.gr:1935/live/myStream.sdp/playlist.m3u8 | webview:https://eurovibesgreece.blogspot.com/2026/11/4e-youtube.html
 #EXTINF:-1 group-title="⛪ΕΚΚΛΗΣΙΑΣΤΙΚΑ" tvg-name="lychnos" tvg-logo="https://i.imgur.com/d6gaydU.png",ΛΥΧΝΟΣ
 https://thor.mental-media.gr:19360/imp/imp.m3u8 | webview:https://eurovibesgreece.blogspot.com/2026/10/lychnostv.html
 #EXTINF:-1 group-title="⛪ΕΚΚΛΗΣΙΑΣΤΙΚΑ" tvg-logo="https://i.imgur.com/aCehw3g.png",ΟΡΘΟΔΟΞΙΑ TV
