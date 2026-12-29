@@ -55,9 +55,32 @@ https://vod.streams.ovh:3876/live/mgrtvlive.m3u8
 http://hbbtvapp.ert.gr/stream.php/v/vid_ertnews_mpeg.2ts
 #EXTINF:-1 group-title="🎥ΤΑΙΝΙΕΣ ΣΕΙΡΕΣ" tvg-logo="https://i.imgur.com/Lzkw32k.png",NET TV TORONTO HD
 https://eu1.streams.gr:8081/netvtoronto/index.m3u8
-
-
-
+#EXTINF:-1 group-title="🇨🇾ΚΥΠΡΙΑKA" tvg-name="berginacy" tvg-logo="https://i.imgur.com/ap2UIzu.png",ΒΕΡΓΙΝΑ TV ΚΥΠΡΟΥ
+webview:https://eurovibesgreece.blogspot.com/2026/11/vergina-tv-cyprus.html
+#EXTINF:-1 group-title="♖ΚΕΝΤΡ. ΜΑΚΕΔΟΝΙΑ" tvg-name="4e" tvg-logo="https://i.imgur.com/L5kqm86.png",4E
+webview:https://eurovibesgreece.blogspot.com/2026/11/4e-tv.html
+#EXTINF:-1 group-title="⛰️ΑΝ.ΜΑΚ θΡΑΚΗ" tvg-name="deltatv" tvg-logo="https://i.imgur.com/eW2YGnv.png",ΔΕΛΤΑ TV
+webview:https://eurovibesgreece.blogspot.com/2026/10/delta-tv.html
+#EXTINF:-1 group-title="⛰️ΑΝ.ΜΑΚ θΡΑΚΗ" tvg-name="centertv" tvg-logo="https://i.imgur.com/GyG8sm3.png",CENTER TV
+webview:https://eurovibesgreece.blogspot.com/2026/10/center-tv.html
+#EXTINF:-1 group-title="⛰️ΑΝ.ΜΑΚ θΡΑΚΗ" tvg-name="starbe" tvg-logo="https://i.imgur.com/5kJDAkS.png",STAR B.E.
+webview:https://eurovibesgreece.blogspot.com/2026/11/star-voreiou-ellados.html
+#EXTINF:-1 group-title="🏞️ΔΥΤ. ΜΑΚΕΔΟΝΙΑ" tvg-name="diktyo1" tvg-logo="https://i.imgur.com/VIMCL7k.png",ΔΙΚΤΥΟ1 (MONO TO ΔΕΛΤΙΟ ΕΙΔΗΣΕΩΝ 21:00-22:00)
+webview:https://eurovibesgreece.blogspot.com/2026/11/diktyo1facebook.html
+#EXTINF:-1 group-title="🌊ΔΥΤ. ΕΛΛΑΔΑ" tvg-name="vimatv" tvg-logo="https://i.imgur.com/ZiHfDLS.png",ΒΗΜΑ TV
+webview:https://eurovibesgreece.blogspot.com/2026/10/vima-tv.html
+#EXTINF:-1 group-title="🌊ΔΥΤ. ΕΛΛΑΔΑ" tvg-name="corfutv" tvg-logo="https://i.imgur.com/HzpFsT5.png",CORFU CHANNEL
+webview:https://eurovibesgreece.blogspot.com/2026/10/corfu-channel.html
+#EXTINF:-1 group-title="🏺ΠΕΛΟΠΟΝΝΗΣΟΣ" tvg-name="hlektratv" tvg-logo="https://i.imgur.com/Ovl7Omf.png",ΗΛΕΚΤΡΑ TV
+webview:https://eurovibesgreece.blogspot.com/2026/10/tv.html
+#EXTINF:-1 group-title="🏺ΠΕΛΟΠΟΝΝΗΣΟΣ" tvg-name="lychnos" tvg-logo="https://i.imgur.com/d6gaydU.png",ΛΥΧΝΟΣ
+webview:https://eurovibesgreece.blogspot.com/2026/10/lychnostvface.html
+#EXTINF:-1 group-title="🏺ΠΕΛΟΠΟΝΝΗΣΟΣ" tvg-name="super" tvg-logo="https://i.imgur.com/64TY2mT.png",SUPER TV (LIVE ΜΟΝΟ 18:30-21:00)
+webview:https://eurovibesgreece.blogspot.com/2026/10/super-tv-facebook.html 
+#EXTINF:-1 group-title="🏝️ΔΩΔ/ΣΟΥ ΣΑΜΟΣ" tvg-name="tharri" tvg-logo="https://i.imgur.com/3j5xrdy.png",ΘΑΡΡΙ TV (ΔΕΝ ΕΚΠΕΜΠΕΙ 24/7)
+webview:https://eurovibesgreece.blogspot.com/2026/11/tharri-tv.html
+#EXTINF:-1 group-title="🚢ΚΥΚΛΑΔΕΣ" tvg-name="volcano" tvg-logo="https://i.imgur.com/DsrUKRY.png",VOLCANO TV (ΜΟΝΟ ΤΟ ΔΕΛΤΙΟ ΕΙΔΗΣΕΩΝ 13:00-14:00)
+webview:https://eurovibesgreece.blogspot.com/2026/10/volcano-tv_02081094755.html
 #EXTINF:-1 group-title="CINEMA" tvg-logo="https://i.imgur.com/D9mqsMn.png",BCI CINEMA
 https://eu1.vectromdigital.com:1936/bcicinema/bcicinema/playlist.m3u8
 #EXTINF:-1 group-title="ΜΟΥΣΙΚΗ" tvg-logo="https://i.imgur.com/LPHxcUo.png",BCI MUSIC
