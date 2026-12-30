@@ -100,7 +100,7 @@ https://raw.githubusercontent.com/jimgate07/grtv/master/streams/FlashTV.m3u8 | h
 #EXTINF:-1 group-title="🏞️ΔΥΤ. ΜΑΚΕΔΟΝΙΑ" tvg-name="diktyo1" tvg-logo="https://i.imgur.com/VIMCL7k.png",ΔΙΚΤΥΟ1 (MONO TO ΔΕΛΤΙΟ ΕΙΔΗΣΕΩΝ 21:00-22:00)
 webview:https://eurovibesgreece.blogspot.com/2026/10/diktyo1.html
 #EXTINF:-1 group-title="🌊ΔΥΤ. ΕΛΛΑΔΑ" tvg-name="axelwostv" tvg-logo="https://i.imgur.com/DbDvmup.png",ΑΧΕΛΩΟΣ TV
-https://acheloostv.streamings.gr/live/stream/index.m3u8
+https://acheloostv.streamings.gr/live/stream/index.m3u8 | https://cdn5.smart-tv-data.com/local/acheloos/manifest.mpd
 #EXTINF:-1 group-title="🌊ΔΥΤ. ΕΛΛΑΔΑ" tvg-name="vimatv" tvg-logo="https://i.imgur.com/ZiHfDLS.png",ΒΗΜΑ TV
 https://fr.crystalweb.net:1936/vima/vima/playlist.m3u8
 #EXTINF:-1 group-title="🌊ΔΥΤ. ΕΛΛΑΔΑ" tvg-name="epirustv1" tvg-logo="https://i.imgur.com/6PovX6q.png",ΗΠΕΙΡΟΣ TV1
