@@ -481,7 +481,7 @@ https://mcdn.antennaplus.gr/live/media0/Drama/HLS/Drama.m3u8
 https://mcdn.antennaplus.gr/live/media0/Comedy/HLS/Comedy.m3u8
 #EXTINF:-1 group-title="ΤΑΙΝΙΕΣ ΣΕΙΡΕΣ" tvg-logo="https://i.imgur.com/vwkr5NC.png",GROOVY
 https://web.onair-radio.eu/groovytv/groovytv/playlist.m3u8
-#EXTINF:-1 group-title="ΤΑΙΝΙΕΣ ΣΕΙΡΕΣ" tvg-logo="https://i.imgur.com/Y5UFoF6.png",SIERRA CHANNEL
+#EXTINF:-1 group-title="ΤΑΙΝΙΕΣ ΣΕΙΡΕΣ" tvg-logo="https://i.imgur.com/aGefgdB.png",NAVONA CHANNEL(ΠΡΩΗΝ SIERRA)
 https://fr.crystalweb.net:1936/sierra/sierra/playlist.m3u8
 #EXTINF:-1 group-title="ΤΑΙΝΙΕΣ ΣΕΙΡΕΣ" tvg-logo="https://i.imgur.com/6STBhNL.png",CINEMA CLASSICS
 https://tv.mediacp.eu:8081/cinemaclassics/index.m3u8
